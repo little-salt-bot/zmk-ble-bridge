@@ -1,7 +1,7 @@
 # ZMK BLE Bridge — action plan
 
 Status: research done, nothing built yet. Owner: Derek. Repo: fork of
-`zmkfirmware/zmk` (`upstream`), branch `master`.
+`zmkfirmware/zmk` (`upstream`), branch `main`.
 
 ## Goal
 
@@ -39,8 +39,8 @@ stay trivial.
 All our code lives under `bridge/`, which is an out-of-tree ZMK module. The
 build passes `-DZMK_EXTRA_MODULES=<repo>/bridge`. No upstream file is edited.
 
-Acceptance check for every milestone: `git diff upstream/master --stat` lists
-only added files.
+Acceptance check for every milestone: `git diff upstream/main --stat` lists only
+added files.
 
 ## Layout
 
